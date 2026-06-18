@@ -1,0 +1,195 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:30px;
+    transition:0.3s;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#333;
+}
+
+#themeBtn{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.task-form{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr auto;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.task-form input,
+.task-form select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+#addTaskBtn{
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    padding:10px;
+}
+
+.search-section{
+    margin-bottom:15px;
+}
+
+#searchInput{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.filters{
+    margin-bottom:20px;
+}
+
+.filter-btn{
+    padding:8px 15px;
+    margin-right:10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.progress-container{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:25px;
+}
+
+#progressBar{
+    width:0%;
+    background:#28a745;
+    color:white;
+    text-align:center;
+    padding:8px;
+    transition:0.3s;
+}
+
+.task-card{
+    background:#fff;
+    border-left:6px solid gray;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.task-card.high{
+    border-left-color:red;
+}
+
+.task-card.medium{
+    border-left-color:orange;
+}
+
+.task-card.low{
+    border-left-color:green;
+}
+
+.task-card.completed{
+    opacity:0.7;
+    text-decoration:line-through;
+}
+
+.task-title{
+    font-size:18px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.task-info{
+    margin-bottom:10px;
+    color:#555;
+}
+
+.task-actions button{
+    margin-right:8px;
+    padding:8px 12px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit-btn{
+    background:#ffc107;
+}
+
+.delete-btn{
+    background:#dc3545;
+    color:white;
+}
+
+.complete-btn{
+    background:#28a745;
+    color:white;
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#1e1e1e;
+}
+
+.dark .container{
+    background:#2d2d2d;
+    color:white;
+}
+
+.dark input,
+.dark select{
+    background:#444;
+    color:white;
+    border:1px solid #666;
+}
+
+.dark .task-card{
+    background:#3a3a3a;
+}
+
+.dark .task-info{
+    color:#ddd;
+}
